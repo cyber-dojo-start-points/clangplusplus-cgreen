@@ -1,9 +1,9 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_cgreen:1d3237e@sha256:c93580f49ccc3a0600955b897cf6888b7c4d06dacf995c30f15cbb78b3faaf3e",
-  "display_name": "C++ (clang++ 23.1.6), Cgreen 1.7.0",
+  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_cgreen:25e8f0c@sha256:4b3a2f826637566418594236f7c3677b09e5854416c6b68f28f36878c65acea3",
+  "display_name": "C++ (clang++ 23.1.7), Cgreen 1.7.0",
   "language": [
     "C++ (clang++)",
-    "23.1.6"
+    "23.1.7"
   ],
   "test_framework": [
     "Cgreen",
